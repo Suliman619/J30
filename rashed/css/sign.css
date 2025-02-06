@@ -1,0 +1,150 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: "Montserrat", serif;
+}
+
+main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background: #e0e9f6; */
+
+    /* background: url("../images/sign-img.png");
+    background-position: -650px 300px;
+    background-repeat: no-repeat;
+    background-size: contain; */
+    height: 100vh;
+}
+
+#right-side{
+    padding-right: 15%;
+}
+
+
+#left-side{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    /* background-color: rgb(35, 100, 122); */
+    /* background: url("../images/sign-img3.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    height: 100%;
+    width: 48%;
+    box-shadow: 0 25px 25px rgba(0, 0, 0, 0.76);
+}
+
+#top{
+    align-self: flex-start;
+    background-color: #244c85;
+    border-radius: 0 0 50px 0;
+    width: 60%;
+    height: 200px;
+}
+
+#contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #244c85;
+    width: 100%;
+    height: 150px;
+}
+
+#contact i{
+    color: white;
+    font-size: 2.5em;
+    margin: 10px;
+}
+
+#head{
+    display: flex;
+    justify-content: center;
+    flex-direction: column-reverse;
+    align-items: center;
+}
+
+#head img{
+    background-color: rgb(218, 218, 218);
+    border-radius: 25px;
+    width: 200px;
+    padding: 25px;
+    margin-right: 25px;
+    filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.5));
+}
+
+#head h1{
+    font-size: 3.5em;
+    /* color: #244c85; */
+    color: white;
+    text-shadow: 3px 3px 10px black;
+}
+
+#signs{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+    background: white;
+    border-radius: 25px;
+    width: 350px;
+    height: fit-content;
+    padding: 15px;
+    /* box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.5); */
+}
+
+#signs h2{
+    font-size: 3em;
+    margin-bottom: 25px;
+}
+
+label{
+    align-self: flex-start;
+    margin: 5px;
+}
+
+.in{
+    width: 100%;
+    font-size: 1.2em;
+    padding: 5px;
+    margin-bottom: 25px;
+}
+
+
+#sign{
+    background-color: #3e68a3;
+    border: 0;
+    border-radius: 10px;
+    color: white;
+    height: 35px;
+    width: 125px;
+    font-size: 1.2em;
+    cursor: pointer;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+#signs p{
+    margin: auto;
+}
+
+
+
+
+
+@media screen and (min-width: 1500px){
+    #signs{
+        transform: scale(1.2);
+    }
+
+    #right-side{
+        padding-right: 25%;
+    }
+}

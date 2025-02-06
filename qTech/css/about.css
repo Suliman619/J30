@@ -1,0 +1,62 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background: url('../images/news_bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    color: white;
+    height: 80vh;
+    padding: 50px;
+}
+
+.main-info{
+    background-color: rgba(45, 25, 77, 0.589);
+    width: fit-content;
+    max-width: 60%;
+    margin-bottom: 50px;
+    padding: 15px;
+    transition: 0.2s;
+}
+
+.main-info h1{
+    font-size: 3em;
+    margin-bottom: 25px;
+    transition: 0.2s;
+}
+
+.main-info:hover{
+    background-color: rgba(45, 25, 77, 0.75);
+    max-width: 70%;
+}
+
+.main-info:hover h1{
+    font-size: 3.8em;
+}
+
+#quote{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(43, 68, 125, 0.75);
+    color: white;
+    width: 80%;
+    height: 10vh;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 100px;
+}
+
+#quote p{
+    margin-bottom: 25px;
+}

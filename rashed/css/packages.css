@@ -1,0 +1,153 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: "Montserrat", serif;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background: #e0e9f6;
+    height: 100vh;
+}
+
+main h1{
+    color: #091287;
+    text-align: center;
+}
+
+main h3{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+#prices{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.price-cards{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: #244c85;
+    border-radius: 25px;
+    color: white;
+    height: 500px;
+    width: 340px;
+    padding: 15px;
+    margin: 25px;
+    transition: 0.2s;
+}
+
+.price-cards:hover{
+    /* transform: scale(1.05); */
+    transform: translateY(-10px);
+}
+
+hr{
+    width: 100%;
+}
+
+.price-cards span{
+    align-self: flex-start;
+}
+
+.price-cards button{
+    background-color: #3e68a300;
+    border: 2px solid #3e68a3;
+    border-radius: 25px;
+    width: 100px;
+    font-size: 1.3em;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+    transition: 0.2s;
+}
+
+.price-cards button:hover{
+    background-color: #3e68a3;
+    transform: scale(1.05);
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(to bottom, #e0e9f6, #ffffff, #ffffff, #ffffff);
+    height: 100vh;
+}
+
+section h1{
+    color: #091287;
+    font-size: 3.5em;
+    margin-bottom: 50px;
+}
+
+table{
+    border: 1px solid black;
+}
+
+th{
+    background-color: rgb(214, 214, 214);
+    font-size: 1.2em;
+    padding: 25px;
+}
+
+th:first-child{
+    background-color: rgb(223, 223, 223);
+    width: 500px;
+}
+
+td{
+    padding: 15px;
+}
+
+td:first-child{
+    font-size: 1.4em;
+}
+
+td:not(:first-child){
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background-color: rgb(229, 229, 247);
+}
+
+td i{
+    font-size: 1.2em;
+}
+
+.fa-circle-check{
+    color: green;
+}
+.fa-circle-xmark{
+    color: red;
+}
+
+@media screen and (min-width: 1500px){
+    main h1{
+        font-size: 4em;
+    }
+
+    main h3{
+        font-size: 1.4em;
+    }
+
+    .price-cards{
+        height: 575px;
+        width: 380px;
+    }
+}

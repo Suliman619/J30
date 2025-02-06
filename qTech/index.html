@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Beiruti:wght@200..900&family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <button class="toggle-btn" onclick="toggleSlide()"><i class="fa-solid fa-bars"></i></button>
+        <nav>
+            <ul id="header-nav">
+                <a href="#"><li>الرئيسية</li></a>
+                <a href="#news"><li>آخر الأخبار</li></a>
+                <a href="#events"><li>فعالياتنا</li></a>
+                <a href="#goals"><li>أهدافنا</li></a>
+                <a href="#partners"><li>شركاء النجاح</li></a>
+            </ul>
+        </nav>
+        <img src="./images/onlyLogo.png" alt="">
+    </header>
+    <div>
+        <nav class="slide-panel" id="slidePanel">
+            <ul class="list">
+                <a href="#"><li>الرئيسية</li></a>
+                <li class="expandable">من نحن
+                    <ul class="sub-list">
+                        <a href="about.html"><li>نبذة</li></a>
+                        <li><a href="structure.html">الهيكل التنظيمي</a></li>
+                        <li><a href="gam.html">أعضاء الجمعية العموموية</a></li>
+                        <li><a href="#">مجلس الإدارة</a></li>
+                        <li><a href="#">الموظفين</a></li>
+                        <li><a href="strategic.html">الخطة الإستراتيجية والتشغيلية</a></li>
+                        <li><a href="investment.html">قرارات الإستثمار والتملك</a></li>
+                    </ul>
+                </li>
+                <li class="expandable">الحوكمة
+                    <ul class="sub-list">
+                        <li><a href="regulations.html">اللوائح والسياسات</a></li>
+                        <li><a href="financial.html">التقارير المالية</a></li>
+                        <li><a href="activity.html">تقارير الأنشطة</a></li>
+                        <li><a href="minutes_meeting.html">محاضر الجمعية</a></li>
+                        <li><a href="statements.html">إفصاح وإقرار</a></li>
+                    </ul>
+                </li>
+                <a href="#"><li>الأخبار</li></a>
+                
+                <!-- Expandable List -->
+                <li class="expandable">الفعاليات والدورات
+                    <ul class="sub-list">
+                        <li><a href="#">ورش العمل</a></li>
+                        <li><a href="#">الدورات التدريبية</a></li>
+                        <li><a href="#">الملتقيات</a></li>
+                    </ul>
+                </li>
+        
+                <li class="expandable">الخدمات
+                    <ul class="sub-list">
+                        <li><a href="#">الخدمات الإلكترونية</a></li>
+                        <li><a href="#">الخدمات الإدارية</a></li>
+                    </ul>
+                </li>
+        
+                <a href="#"><li>رضاء المستفيدين</li></a>
+                <a href="#"><li>اتصل بنا</li></a>
+            </ul>
+        </nav>
+        
+    </div>
+
+
+    <main>
+        <div id="navLists">
+            <ul>
+                <li>
+                    <a href="#">من نحن</a>
+                    <ul class="dropdown">
+                        <li><a href="about.html">نبذة</a></li>
+                        <li><a href="structure.html">الهيكل التنظيمي</a></li>
+                        <li><a href="gam.html">أعضاء الجمعية العموموية</a></li>
+                        <li><a href="#">مجلس الإدارة</a></li>
+                        <li><a href="#">الموظفين</a></li>
+                        <li><a href="strategic.html">الخطة الإستراتيجية والتشغيلية</a></li>
+                        <li><a href="investment.html">قرارات الإستثمار والتملك</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">الحوكمة</a>
+                    <ul class="dropdown">
+                        <li><a href="regulations.html">اللوائح والسياسات</a></li>
+                        <li><a href="financial.html">التقارير المالية</a></li>
+                        <li><a href="activity.html">تقارير الأنشطة</a></li>
+                        <li><a href="minutes_meeting.html">محاضر الجمعية</a></li>
+                        <li><a href="statements.html">إفصاح وإقرار</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">الأخبار</a></li>
+                <li><a href="#">الفعاليات والدورات</a></li>
+                <li>
+                    <a href="#">الخدمات</a>
+                    <ul class="dropdown">
+                        <li><a href="#">طلب عضوية الجمعية العمومية</a></li>
+                        <li><a href="#">طلب صيانة ودعم فني</a></li>
+                        <li><a href="#">تسجيل متطوع</a></li>
+                        <li><a href="#">طلب شراكة مجتمعية</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">رضاء المستفيدين</a>
+                    <ul class="dropdown">
+                        <li><a href="#">المستفيدين</a></li>
+                        <li><a href="#">المتطوعين</a></li>
+                        <li><a href="#">الموظفين</a></li>
+                        <li><a href="#">الجهات المانحة</a></li>
+                        <li><a href="#">نتائج الإستبيانات</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">اتصل بنا</a>
+                    <ul class="dropdown">
+                        <li><a href="#">سجل إهتمامك</a></li>
+                        <li><a href="#">الأستفسارات أو المقترحات</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        
+        <div id="divMain">
+            <div id="div-btns">
+                <a href="#news"><button>آخر الأخبار</button></a>
+                <a href="#events"><button>فعالياتنا</button></a>
+                <a href="#goals"><button>أهدافنا</button></a>
+                <a href="#partners"><button>شركاء النجاح</button></a>
+            </div>
+            <div id="info">
+                <h1>انضم معنا</h1>
+                <p>نتطلع للمساهمة الفعالة في دفع المسيرة التقنية نحو التميز في المنطقة،
+                     ورفع مستوى القدرات والمهارات التقنية لأفراد المنطقة، ونشر ثقافة العطاء الرقمي.
+                </p>
+                <button><i id="space" class="fa-solid fa-arrow-left-long"></i> التسجيل</button>
+            </div>
+        </div>
+    </main>
+
+
+    <section id="news" class="sections">
+        <h1>آخر الأخبار</h1>
+        <div class="container">
+            <div class="cards">
+                <img src="./images/background.jpeg" alt="">
+                <div class="card-info">
+                    <h3>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم</h3>
+                    <p>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم والذي تشرف عليه #جامعة_القصيم_التقنية بقيادة أ. عبدالله</p>
+                </div>
+            </div>
+            <div class="cards">
+                <img src="./images/background.jpeg" alt="">
+                <div class="card-info">
+                    <h3>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم</h3>
+                    <p>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم والذي تشرف عليه #جامعة_القصيم_التقنية بقيادة أ. عبدالله</p>
+                </div>
+            </div>
+            <div class="cards">
+                <img src="./images/background.jpeg" alt="">
+                <div class="card-info">
+                    <h3>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم</h3>
+                    <p>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم والذي تشرف عليه #جامعة_القصيم_التقنية بقيادة أ. عبدالله</p>
+                </div>
+            </div>
+        </div>
+        <button id="news-all" class="showAll">عرض الكل</button>
+    </section>
+
+
+    <section id="events" class="sections">
+        <h1>فعالياتنا</h1>
+        <div class="container">
+            <div class="cards">
+                <img src="./images/background.jpeg" alt="">
+                <div class="card-info">
+                    <h3>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم</h3>
+                    <p>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم والذي تشرف عليه #جامعة_القصيم_التقنية بقيادة أ. عبدالله</p>
+                </div>
+            </div>
+            <div class="cards">
+                <img src="./images/background.jpeg" alt="">
+                <div class="card-info">
+                    <h3>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم</h3>
+                    <p>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم والذي تشرف عليه #جامعة_القصيم_التقنية بقيادة أ. عبدالله</p>
+                </div>
+            </div>
+            <div class="cards">
+                <img src="./images/background.jpeg" alt="">
+                <div class="card-info">
+                    <h3>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم</h3>
+                    <p>تدريب طلاب قسم الأمن السيبراني من الكلية التطبيقية بعنيزة- جامعة القصيم والذي تشرف عليه #جامعة_القصيم_التقنية بقيادة أ. عبدالله</p>
+                </div>
+            </div>
+        </div>
+        <button id="events-all" class="showAll">عرض الكل</button>
+    </section>
+
+
+    <section id="numbers">
+        <h1>قصيم تك في أرقام</h1>
+        <div id="div-num">
+            <div class="nums">
+                <i class="fa-solid fa-users"></i>
+                <h2>401</h2>
+                <p>منتسب</p>
+            </div>
+            <div class="nums">
+                <i class="fa-solid fa-house-laptop"></i>
+                <h2>60</h2>
+                <p>الفعاليات</p>
+            </div>
+            <div class="nums">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h2>700</h2>
+                <p>ساعة تدريبية</p>
+            </div>
+            <div class="nums">
+                <i class="fa-solid fa-user-group"></i>
+                <h2>1450</h2>
+                <p>مستفيد</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="goals">
+        <h1>أهدافنا</h1>
+        <div id="div-goals">
+            <div class="nums">
+                <i class="fa-solid fa-bullhorn"></i>
+                <h2>توفير</h2>
+                <p>توفير قنوات يقوم من خلالها المنتسبون للمجموعة بالمساهمة التقنية في كل المجالات.</p>
+            </div>
+            <div class="nums">
+                <i class="fa-solid fa-calendar-days"></i>
+                <h2>إقامة</h2>
+                <p>إقامة الفعاليات والأنشطة التقنية والمشاركة بها داخل المنطقة وخارجه.</p>
+            </div>
+            <div class="nums">
+                <i class="fa-solid fa-location-dot"></i>
+                <h2>تهيئة</h2>
+                <p>تهيئة بيئة وملتقى للمهتمين بالتقنية بمنطقة القصيم.</p>
+            </div>
+            <div class="nums">
+                <i class="fa-solid fa-seedling"></i>
+                <h2>إثراء</h2>
+                <p>إثراء المعرفة التقنية بمنطقة القصيم.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="partners">
+        <h1>شركاء النجاح</h1>
+        <button id="prev" class="arrows">&#10094;</button>
+        <div class="img-container">
+            <div id="imgs">
+                <img src="./images/stc.png" alt="">
+                <img src="./images/stc.png" alt="">
+                <img src="./images/stc.png" alt="">
+                <img src="./images/stc.png" alt="">
+                <img src="./images/stc.png" alt="">
+                <img src="./images/stc.png" alt="">
+            </div>
+        </div>
+        <button id="next" class="arrows">&#10095;</button>
+    </section>
+
+
+    <footer>
+        <div id="F-div">
+            <div id="footer-R">
+                <img src="./images/logo2.png" alt="">
+                <p>نتطلع للمساهمة الفعالة في دفع المسيرة التقنية نحو التميز في المنطقة، 
+                    ورفع مستوى القدرات والمهارات التقنية لأفراد المنطقة، ونشر ثقافة العطاء الرقمي.
+                </p>
+                <div id="icons">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+            <div id="footer-L">
+                <a href="">انضم معنا <i class="fa-solid fa-pen-to-square"></i></a>
+                <a href="">info@qassim.tech <i class="fa-regular fa-envelope"></i></a>
+            </div>
+        </div>
+        <hr/>
+        <div id="copyright">
+            <p>2024 <i class="fa-regular fa-copyright"></i> جميع الحقوق محفوظة لجمعية القصيم التقنية</p>
+        </div>
+    </footer>
+
+    <script>
+
+        window.addEventListener("scroll", function () {
+            var panel = document.getElementById('slidePanel');
+            var innerBtn = document.querySelector(".toggle-btn");
+            var currentLeft = panel.style.left;
+            var header = document.querySelector("header");
+            var newsSection = document.getElementById("news");
+            var newsTop = newsSection.offsetTop;
+
+            if (window.scrollY >= newsTop) {
+                header.classList.add("fixed-header");
+            }else{
+                header.classList.remove("fixed-header");
+                panel.style.left = '-30%'; // Slide out
+                innerBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+            }
+        });
+
+        function toggleSlide() {
+            var panel = document.getElementById('slidePanel');
+            var innerBtn = document.querySelector(".toggle-btn");
+            var currentLeft = panel.style.left;
+            var header = document.querySelector("header");
+            
+            if(header.classList.contains("fixed-header")){
+                if (currentLeft === '0px') {
+                    panel.style.left = '-30%'; // Slide out
+                    innerBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+                } else {
+                    panel.style.left = '0'; // Slide in
+                    innerBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+                }
+            }else{}
+        }
+
+
+
+        const imgs = document.getElementById("imgs");
+        const prev = document.getElementById("prev");
+        const next = document.getElementById("next");
+
+        const imgWidth = 250; // Image width
+        const visibleImages = 3; // Number of visible images
+        const totalImages = imgs.children.length; // Total images
+        let index = 0;
+
+        next.addEventListener("click", () => {
+            index++;
+            if (index > totalImages - visibleImages) {
+                index = 0; // Loop back to the start
+            }
+            updateCarousel();
+        });
+
+        prev.addEventListener("click", () => {
+            index--;
+            if (index < 0) {
+                index = totalImages - visibleImages; // Loop to the last set
+            }
+            updateCarousel();
+        });
+
+        function updateCarousel() {
+            imgs.style.transform = `translateX(-${index * imgWidth}px)`;
+        }
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+            let expandableItems = document.querySelectorAll(".expandable");
+
+            expandableItems.forEach((item) => {
+                item.addEventListener("click", function (event) {
+                    event.stopPropagation(); // Prevent event from reaching the document
+
+                    // Close all other dropdowns
+                    expandableItems.forEach((otherItem) => {
+                        if (otherItem !== this) {
+                            otherItem.classList.remove("active");
+                        }
+                    });
+
+                    // Toggle the clicked dropdown
+                    this.classList.toggle("active");
+                });
+            });
+
+            // Close dropdowns when clicking outside
+            document.addEventListener("click", function () {
+                expandableItems.forEach((item) => {
+                    item.classList.remove("active");
+                });
+            });
+        });
+
+
+
+    </script>
+</body>
+</html>
